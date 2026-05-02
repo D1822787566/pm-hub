@@ -1,0 +1,10 @@
+# pm-hub 配置示例
+# 复制到项目根的 .pm-hub/config.yaml 并按需修改。
+#
+# Phase 0.5 视觉设计 skill 列表。空列表 = 跳过 Phase 0.5。
+# 规则：2+ 个时 T1/T2 并行、T3 串行；1 个时单调。
+#
+# 默认推荐 huashu-design（MIT，安装：npx skills add alchaincyf/huashu-design）
+# 你也可以加入自己的 design skill（如个人设计系统）。
+design_skills:
+  - huashu-design

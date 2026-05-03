@@ -3,6 +3,8 @@
 > PM-as-hub orchestration for Claude Code: requirement lifecycle,
 > complexity-tiered feature delivery, and exception flow - one closed loop.
 
+[English](README.md) | [中文](README.zh.md)
+
 [Methodology](docs/methodology.md) · [Example PM.md](examples/PM.md) · [Case study](docs/case-study.md)
 
 ## Why
